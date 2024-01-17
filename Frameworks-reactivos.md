@@ -5,9 +5,9 @@ Es una **biblioteca** o conjunto de herramientas que nos facilitan construir sis
 
 ## Ejemplos de frameworks reactivos:
 
-*  Angular, 
+*  Angular 
 * Vue.js  
-* React. 
+* React 
 
 React, en particular, se ha vuelto muy popular en el desarrollo web por su enfoque en la construcción de interfaces de usuario reactivas y eficientes.
 
