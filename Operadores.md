@@ -8,7 +8,7 @@ Es una función que se encarga de transformar, combinar o manejar streams de dat
 * Se pueden combinar fácilmente unos con otros formando pipelines reactivos.
 * Son en su mayoría funciones puras sin efectos secundarios.
 
-## Se pueden clasificar en varias categorías según su función, por ejemplo:
+## Se pueden clasificar en varias categorías según su función:
 
 peradores de Transformación: Estos operadores transforman los eventos emitidos por un observable. Ejemplos incluyen map (transforma cada evento a otro valor), filter (filtra eventos basándose en una condición) y mergeMap (transforma cada evento a un nuevo observable y luego los combina en un solo flujo).
 
